@@ -317,7 +317,7 @@ export default function AboutPage() {
 
               <div className="pt-2">
                 <p className="text-xs font-black uppercase tracking-wider text-amber-950">
-                  Trust Nature. Choose Brundavanam.
+                  Trust Nature. Choose Brundavanam .
                 </p>
               </div>
             </div>
